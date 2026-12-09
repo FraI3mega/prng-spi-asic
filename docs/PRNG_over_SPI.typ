@@ -225,13 +225,19 @@ print(rxdata)
 
 ```
 
-After running this little script, I got back this response.
-```
-b'\xaa'
-b'\xaa\xbb'
-b'\xb7@'
-```
-Which means that the design works.
+After wiring everything up, I ran the code and got back a correct respone, which means that the desgin works.
+
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 1em,
+  [
+    #figure(image("TangNano.jpg"), caption: [The two boards wired together])
+  ],
+  [
+    #figure(image("thonny.png"), caption: [The code running on the board])
+  ],
+)
+
 
 = But Why
 
